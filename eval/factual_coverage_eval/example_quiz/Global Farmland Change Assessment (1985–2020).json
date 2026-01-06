@@ -1,0 +1,858 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What is the time range covered by the global 30 m cropland dynamic monitoring results?",
+      "answer": "1985–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Results and Analysis**",
+        "segment_id": "1_4",
+        "char_start": 58,
+        "char_end": 145
+      },
+      "supporting_sentences": [
+        "3** Per-capita cropland area of the world’s 20 most populous countries (1985–2020)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4245584564941203,
+        "passed": true
+      }
+    },
+    {
+      "question": "What unit is used to measure cropland area change in Figure 2.2?",
+      "answer": "km²",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Results and Analysis**",
+        "segment_id": "1_4",
+        "char_start": 892,
+        "char_end": 918
+      },
+      "supporting_sentences": [
+        "438 km² per 1,000 people**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6139159388594484,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset source is used to report the number of undernourished people globally?",
+      "answer": "Food and Agriculture Organization of the United Nations (FAO)",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Background**",
+        "segment_id": "1_1",
+        "char_start": 353,
+        "char_end": 712
+      },
+      "supporting_sentences": [
+        "According to statistics from the **Food and Agriculture Organization of the United Nations (FAO)**, the global number of people suffering from hunger showed a decreasing trend in the early 21st century, but this trend has reversed in recent years — the number of undernourished people increased from **604 million in 2014 to 768 million in 2020** (FAOa, 2020)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.49805478962628763,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the number of undernourished people globally in 2020 according to FAO statistics?",
+      "answer": "768 million",
+      "category": "value",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Background**",
+        "segment_id": "1_1",
+        "char_start": 643,
+        "char_end": 648
+      },
+      "supporting_sentences": [
+        "SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.22357202799795436,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the name of the model proposed for cropland monitoring in the study?",
+      "answer": "coupled continuous change detection and dynamic updating model",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Discussion and Outlook**",
+        "segment_id": "1_6",
+        "char_start": 88,
+        "char_end": 214
+      },
+      "supporting_sentences": [
+        "The resulting **global 30 m cropland dynamic dataset (1985–2020)** provides high-resolution insights into land-use transitions"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3540584798928318,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the global cropland dynamic dataset produced in the study?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Discussion and Outlook**",
+        "segment_id": "1_6",
+        "char_start": 302,
+        "char_end": 428
+      },
+      "supporting_sentences": [
+        "The resulting **global 30 m cropland dynamic dataset (1985–2020)** provides high-resolution insights into land-use transitions"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24609179444200682,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the Landsat satellite imagery used in the study?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 26,
+        "char_end": 35
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36562903685717374,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset was used to obtain global and national population statistics from 1985 to 2020?",
+      "answer": "UN Department of Economic and Social Affairs, Population Division",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 494,
+        "char_end": 631
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global and national **population statistics** from the UN Department of Economic and Social Affairs, Population Division"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5730825940624695,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range does the Global 30 m Landsat satellite imagery cover?",
+      "answer": "1985–2020",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 4,
+        "char_end": 79
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global **30 m Landsat satellite imagery** time series data"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4688531875386202,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 2.3?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 15,
+        "char_end": 22
+      },
+      "supporting_sentences": [
+        "**SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36408264545482993,
+        "passed": true
+      }
+    },
+    {
+      "question": "What does SDG 2.3 aim to double by 2030?",
+      "answer": "the agricultural productivity and incomes of small-scale food producers",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 28,
+        "char_end": 395
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6902326566384597,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which groups are specifically mentioned in SDG 2.3 as targets for increased productivity and income?",
+      "answer": "women, indigenous peoples, family farmers, pastoralists, and fishers",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 115,
+        "char_end": 482
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6298058337041436,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the means through which SDG 2.3 aims to achieve its goal?",
+      "answer": "secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 203,
+        "char_end": 570
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.656954654072825,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the net change in global cropland area between 1985 and 2020?",
+      "answer": "The net gain in global cropland area was approximately 4.23 × 10⁵ km².",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Key Findings**",
+        "segment_id": "1_5",
+        "char_start": 79,
+        "char_end": 181
+      },
+      "supporting_sentences": [
+        "Over the 35-year period, global cropland area increased steadily, with a **net gain of approximately 4"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8572650069916242,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range does the population statistics data cover?",
+      "answer": "1985–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 4,
+        "char_end": 79
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global **30 m Landsat satellite imagery** time series data"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4688531875386202,
+        "passed": true
+      }
+    },
+    {
+      "question": "From which organization were the population statistics obtained?",
+      "answer": "UN Department of Economic and Social Affairs, Population Division",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 494,
+        "char_end": 631
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global and national **population statistics** from the UN Department of Economic and Social Affairs, Population Division"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5730825940624695,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of spatial resolution used in the cropland dynamic monitoring?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Methodology**",
+        "segment_id": "1_3",
+        "char_start": 1313,
+        "char_end": 1322
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36562903685717374,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset and time range were used for the cropland dynamics assessment?",
+      "answer": "Landsat satellite observations (1985–2020)",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Discussion and Outlook**",
+        "segment_id": "1_6",
+        "char_start": 31,
+        "char_end": 308
+      },
+      "supporting_sentences": [
+        "This study, based on long-term Landsat satellite observations (1985–2020), proposed a **coupled continuous change detection and dynamic updating model** for cropland monitoring, significantly improving the **temporal continuity and reliability** of cropland dynamics assessment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5372843689215534,
+        "passed": true
+      }
+    },
+    {
+      "question": "What types of access are included in SDG 2.3 to support small-scale food producers?",
+      "answer": "secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 203,
+        "char_end": 570
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.656954654072825,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset was used for global land-cover products in 2020?",
+      "answer": "Global 30 m land-cover products, including GLC_FCS30 (2020, 30 m), GlobeLand30 (2020, 30 m), and GFSAD30 cropland product.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 77,
+        "char_end": 406
+      },
+      "supporting_sentences": [
+        "* **2020:** Global **30 m land-cover products**, including:\n\n  * The team’s self-developed fine classification product **GLC_FCS30 (2020, 30 m)**;\n  * The **GlobeLand30 (2020, 30 m)** product from the National Geomatics Center of China;\n  * The **Global Food Security Analysis Data at 30 m (GFSAD30)** cropland product from the U"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9024692513808287,
+        "passed": true
+      }
+    },
+    {
+      "question": "What data source provided the population statistics for the period 1985–2020?",
+      "answer": "UN Department of Economic and Social Affairs, Population Division.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 494,
+        "char_end": 631
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global and national **population statistics** from the UN Department of Economic and Social Affairs, Population Division"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5930644336823693,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the global population statistics used in the analysis?",
+      "answer": "1985–2020",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 4,
+        "char_end": 79
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global **30 m Landsat satellite imagery** time series data"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4688531875386202,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the name of the model proposed for cropland monitoring in the study?",
+      "answer": "Coupled continuous change detection and dynamic updating model",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Discussion and Outlook**",
+        "segment_id": "1_6",
+        "char_start": 88,
+        "char_end": 214
+      },
+      "supporting_sentences": [
+        "The resulting **global 30 m cropland dynamic dataset (1985–2020)** provides high-resolution insights into land-use transitions"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.34664618329541896,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the cropland dynamic monitoring achieved in this study?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Methodology**",
+        "segment_id": "1_3",
+        "char_start": 1313,
+        "char_end": 1322
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36562903685717374,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time period does the global cropland dynamic monitoring cover in this study?",
+      "answer": "1985 to 2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Methodology**",
+        "segment_id": "1_3",
+        "char_start": 1612,
+        "char_end": 1690
+      },
+      "supporting_sentences": [
+        "This enables global **30 m cropland dynamic monitoring** from **1985 to 2020**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3753647199331916,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the net change in global cropland area between 1985 and 2020?",
+      "answer": "The net gain in global cropland area was approximately 4.23 × 10⁵ km².",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Key Findings**",
+        "segment_id": "1_5",
+        "char_start": 79,
+        "char_end": 181
+      },
+      "supporting_sentences": [
+        "Over the 35-year period, global cropland area increased steadily, with a **net gain of approximately 4"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8572650069916242,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit used for measuring cropland area change in Figure 2.2?",
+      "answer": "km²",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Results and Analysis**",
+        "segment_id": "1_4",
+        "char_start": 892,
+        "char_end": 918
+      },
+      "supporting_sentences": [
+        "438 km² per 1,000 people**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6139159388594484,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset or time range was used to generate the global cropland dynamic monitoring results?",
+      "answer": "1985–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Results and Analysis**",
+        "segment_id": "1_4",
+        "char_start": 58,
+        "char_end": 145
+      },
+      "supporting_sentences": [
+        "3** Per-capita cropland area of the world’s 20 most populous countries (1985–2020)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4245584564941203,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 2.3?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 15,
+        "char_end": 22
+      },
+      "supporting_sentences": [
+        "**SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36408264545482993,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which groups are specifically mentioned as targets of SDG 2.3?",
+      "answer": "women, indigenous peoples, family farmers, pastoralists, and fishers",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 115,
+        "char_end": 482
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6298058337041436,
+        "passed": true
+      }
+    },
+    {
+      "question": "What types of access are emphasized in SDG 2.3 to support small-scale food producers?",
+      "answer": "secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Corresponding SDG Target**",
+        "segment_id": "1_0",
+        "char_start": 203,
+        "char_end": 570
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.656954654072825,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the Landsat satellite imagery used in the study?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 26,
+        "char_end": 35
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36562903685717374,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range does the population statistics data cover?",
+      "answer": "1985–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 4,
+        "char_end": 79
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global **30 m Landsat satellite imagery** time series data"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4688531875386202,
+        "passed": true
+      }
+    },
+    {
+      "question": "From which organization were the population statistics obtained?",
+      "answer": "UN Department of Economic and Social Affairs, Population Division",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Earth Big Data Utilized**",
+        "segment_id": "1_2",
+        "char_start": 494,
+        "char_end": 631
+      },
+      "supporting_sentences": [
+        "* **1985–2020:** Global and national **population statistics** from the UN Department of Economic and Social Affairs, Population Division"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5730825940624695,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the number of undernourished people globally in 2020 according to FAO data?",
+      "answer": "768 million",
+      "category": "value",
+      "source_span": {
+        "doc_id": "1",
+        "section": "**Background**",
+        "segment_id": "1_1",
+        "char_start": 643,
+        "char_end": 648
+      },
+      "supporting_sentences": [
+        "SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.22357202799795436,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 35,
+    "discard_reasons": {
+      "semantic_low": 33,
+      "dup_question": 21
+    },
+    "phase": {
+      "p1": 22,
+      "p2": 35,
+      "p3": 0
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/1.md"
+}

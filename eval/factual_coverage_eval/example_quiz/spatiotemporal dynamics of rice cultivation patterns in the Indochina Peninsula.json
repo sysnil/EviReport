@@ -1,0 +1,931 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What is the definition of the rice multiple-cropping index according to SDG 2.4.1?",
+      "answer": "Rice multiple-cropping index: (Total rice-planted area / Paddy area) × 100%.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Methodology",
+        "segment_id": "8_3",
+        "char_start": 1455,
+        "char_end": 1534
+      },
+      "supporting_sentences": [
+        "**Rice multiple-cropping index:** (Total rice-planted area / Paddy area) × 100%"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9846816609374919,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which land-cover product was used to extract cropland distribution from 2000 to 2019 at 5-year intervals?",
+      "answer": "CGLS-LC100",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Methodology",
+        "segment_id": "8_3",
+        "char_start": 148,
+        "char_end": 230
+      },
+      "supporting_sentences": [
+        "**\nUsing the **CGLS-LC100** land-cover product, we build a training sample library"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.663037199545843,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range for the mapped rice distribution and multiple-cropping indices in the Indochina Peninsula?",
+      "answer": "2000–2019",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 154,
+        "char_end": 155
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3699484806551759,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which Sustainable Development Goal is the evaluation framework aligned with?",
+      "answer": "SDG 2.4.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 180,
+        "char_end": 181
+      },
+      "supporting_sentences": [
+        "4"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40941956985744377,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the multiple-cropping index in Vietnam's Mekong Delta in 2019?",
+      "answer": "214",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "3. Analysis of Typical Areas",
+        "segment_id": "8_6",
+        "char_start": 673,
+        "char_end": 678
+      },
+      "supporting_sentences": [
+        "81%**"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38816581847547615,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit or metric used to measure validation accuracy for paddy distribution in the study?",
+      "answer": "overall accuracy (OA)",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 312,
+        "char_end": 424
+      },
+      "supporting_sentences": [
+        "The **overall accuracy (OA)** exceeds **92%** for paddy distribution and **86%** for the multiple-cropping index"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5568475674141408,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is a key limitation mentioned in the validation approach of the study?",
+      "answer": "Due to limited reference products, we used two validation strategies",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 0,
+        "char_end": 72
+      },
+      "supporting_sentences": [
+        "Due to limited reference products, we used two validation strategies:\n\n1"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.9808075313912087,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the rice distribution datasets produced for the Indochina Peninsula?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Key Points",
+        "segment_id": "8_7",
+        "char_start": 13,
+        "char_end": 22
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.31787830656696797,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset time intervals were used to produce the rice distribution and cropping-pattern datasets for the Indochina Peninsula?",
+      "answer": "5-year intervals (2000–2019)",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Key Points",
+        "segment_id": "8_7",
+        "char_start": 113,
+        "char_end": 300
+      },
+      "supporting_sentences": [
+        "* Produced **500 m** resolution rice distribution and cropping-pattern datasets for the Indochina Peninsula at **5-year intervals (2000–2019)**, providing spatial data support for **SDG 2"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.48635023570985025,
+        "passed": true
+      }
+    },
+    {
+      "question": "What indicator is supported by the rice distribution datasets in relation to the Sustainable Development Goals?",
+      "answer": "SDG 2.4.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Key Points",
+        "segment_id": "8_7",
+        "char_start": 182,
+        "char_end": 191
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2784889190576248,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 2.4?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Corresponding Target",
+        "segment_id": "8_0",
+        "char_start": 16,
+        "char_end": 23
+      },
+      "supporting_sentences": [
+        "**SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36408264545482993,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the MODIS NDVI data used in the study?",
+      "answer": "250 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 52,
+        "char_end": 122
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40152948943102496,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the MODIS NDWI daily time series?",
+      "answer": "2000–2019",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 4,
+        "char_end": 74
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.47847153722569336,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the Landsat data used for the Indochina Peninsula?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 384,
+        "char_end": 454
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.31416304497387704,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit or metric used to measure validation accuracy for paddy distribution and multiple-cropping index in the random sample validation?",
+      "answer": "Overall accuracy (OA)",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 312,
+        "char_end": 424
+      },
+      "supporting_sentences": [
+        "The **overall accuracy (OA)** exceeds **92%** for paddy distribution and **86%** for the multiple-cropping index"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5543834339052713,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the error rate when comparing the 2015 paddy area product with national statistics in the five countries?",
+      "answer": "<10%",
+      "category": "method",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 572,
+        "char_end": 635
+      },
+      "supporting_sentences": [
+        "12 shows the **2015** paddy distribution for the five countries"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3325636801414388,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator is the evaluation framework aligned with for rice sustainability assessment?",
+      "answer": "SDG 2.4.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 180,
+        "char_end": 181
+      },
+      "supporting_sentences": [
+        "4"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40941956985744377,
+        "passed": true
+      }
+    },
+    {
+      "question": "What limitation of current mapping methods does the study aim to address by using higher-resolution SAR data?",
+      "answer": "optical-imagery constraints in rice areas",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 854,
+        "char_end": 1001
+      },
+      "supporting_sentences": [
+        "1-aligned** evaluation framework for rice, analyzed spatiotemporal changes in cropping patterns, and clarified national differences regarding SDG 2"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5594951654639059,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range does the analysis of rice cultivation changes cover in the Indochina regions?",
+      "answer": "2000–2019",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "3. Analysis of Typical Areas",
+        "segment_id": "8_6",
+        "char_start": 286,
+        "char_end": 361
+      },
+      "supporting_sentences": [
+        "The multiple-cropping index increases from **185 (2000)** to **214 (2019)**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4752173564850514,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did the multiple-cropping index trend differ between Vietnam and Thailand from 2000 to 2019?",
+      "answer": "Vietnam experienced a large increase in the multiple-cropping index (178 → 191), while Thailand showed only a small increase (121 → 125), despite both countries having declining paddy areas.",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "8",
+        "section": "2. Changes in Rice Cropping Patterns, 2000–2019",
+        "segment_id": "8_5",
+        "char_start": 47,
+        "char_end": 221
+      },
+      "supporting_sentences": [
+        "13):\n\n* **Vietnam:** slight **decrease** in paddy area, but a **large increase** in multiple-cropping index from **178 → 191**; total rice-planted area **slightly increases**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8724924791801085,
+        "passed": true
+      }
+    },
+    {
+      "question": "What limitation is mentioned regarding reference products in the validation process?",
+      "answer": "Due to limited reference products, we used two validation strategies",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 0,
+        "char_end": 72
+      },
+      "supporting_sentences": [
+        "Due to limited reference products, we used two validation strategies:\n\n1"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.9808075313912087,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit or metric used to measure validation accuracy for paddy distribution and multiple-cropping index in the random sample validation?",
+      "answer": "Overall accuracy (OA)",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 312,
+        "char_end": 424
+      },
+      "supporting_sentences": [
+        "The **overall accuracy (OA)** exceeds **92%** for paddy distribution and **86%** for the multiple-cropping index"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5543834339052713,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the overall accuracy for paddy distribution and for the multiple-cropping index in the random sample validation?",
+      "answer": "92% for paddy distribution and 86% for the multiple-cropping index",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 306,
+        "char_end": 418
+      },
+      "supporting_sentences": [
+        "The **overall accuracy (OA)** exceeds **92%** for paddy distribution and **86%** for the multiple-cropping index"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8448801854281542,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is a key limitation mentioned in the validation approach for the paddy mapping in the Indochina Peninsula?",
+      "answer": "Limited reference products",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "8",
+        "section": "1. Mapping 2015 Paddy Distribution and Rice Multiple-Cropping",
+        "segment_id": "8_4",
+        "char_start": 7,
+        "char_end": 79
+      },
+      "supporting_sentences": [
+        "Due to limited reference products, we used two validation strategies:\n\n1"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5801434507195826,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of the rice multiple-cropping index according to SDG 2.4.1?",
+      "answer": "(Total rice-planted area / Paddy area) × 100%",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Methodology",
+        "segment_id": "8_3",
+        "char_start": 1489,
+        "char_end": 1568
+      },
+      "supporting_sentences": [
+        "**Rice multiple-cropping index:** (Total rice-planted area / Paddy area) × 100%"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.8277626417357219,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which land-cover product was used to extract cropland distribution every five years from 2000 to 2019?",
+      "answer": "CGLS-LC100",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Methodology",
+        "segment_id": "8_3",
+        "char_start": 148,
+        "char_end": 230
+      },
+      "supporting_sentences": [
+        "**\nUsing the **CGLS-LC100** land-cover product, we build a training sample library"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.663037199545843,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the MODIS NDVI data used in the study?",
+      "answer": "250 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 52,
+        "char_end": 122
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40152948943102496,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset provides global land-cover data for the year 2015 at 100 m resolution?",
+      "answer": "Copernicus Global Land Service (CGLS)",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 189,
+        "char_end": 295
+      },
+      "supporting_sentences": [
+        "* **2015** global land-cover data from the **Copernicus Global Land Service (CGLS)**, **100 m** resolution"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6303861848315626,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the MODIS NDWI daily time series?",
+      "answer": "2000–2019",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 4,
+        "char_end": 74
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.47847153722569336,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the Landsat data covering the Indochina Peninsula?",
+      "answer": "30 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "8_2",
+        "char_start": 384,
+        "char_end": 454
+      },
+      "supporting_sentences": [
+        "* **2000–2019** MODIS **NDVI** daily time series, **250 m** resolution"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.31416304497387704,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the rice distribution datasets produced for the Indochina Peninsula?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Key Points",
+        "segment_id": "8_7",
+        "char_start": 13,
+        "char_end": 22
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.31787830656696797,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator does the rice distribution dataset support?",
+      "answer": "SDG 2.4.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Key Points",
+        "segment_id": "8_7",
+        "char_start": 182,
+        "char_end": 191
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2784889190576248,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range for the mapped rice distribution and multiple-cropping indices in the Indochina Peninsula?",
+      "answer": "2000–2019",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 154,
+        "char_end": 155
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3699484806551759,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which Sustainable Development Goal indicator is the evaluation framework aligned with for rice?",
+      "answer": "SDG 2.4.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Discussion and Outlook",
+        "segment_id": "8_8",
+        "char_start": 180,
+        "char_end": 181
+      },
+      "supporting_sentences": [
+        "4"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40941956985744377,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the multiple-cropping index in Vietnam's Mekong Delta in 2019?",
+      "answer": "214",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "3. Analysis of Typical Areas",
+        "segment_id": "8_6",
+        "char_start": 673,
+        "char_end": 678
+      },
+      "supporting_sentences": [
+        "81%**"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38816581847547615,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 2.4?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "8",
+        "section": "Corresponding Target",
+        "segment_id": "8_0",
+        "char_start": 16,
+        "char_end": 23
+      },
+      "supporting_sentences": [
+        "**SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36408264545482993,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to assess changes in rice indicators for the five countries from 2000 to 2019?",
+      "answer": "The 5-year rice thematic layers (Figure 2.13) and Figure 2.14 mapping spatial dynamics are used as the dataset.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "8",
+        "section": "2. Changes in Rice Cropping Patterns, 2000–2019",
+        "segment_id": "8_5",
+        "char_start": 0,
+        "char_end": 46
+      },
+      "supporting_sentences": [
+        "From the 5-year rice thematic layers (Figure 2"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8327169235506662,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did the multiple-cropping index trend differ between Vietnam and Laos from 2000 to 2019?",
+      "answer": "Vietnam experienced a large increase in the multiple-cropping index (178 → 191), while Laos saw a slight decrease.",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "8",
+        "section": "2. Changes in Rice Cropping Patterns, 2000–2019",
+        "segment_id": "8_5",
+        "char_start": 47,
+        "char_end": 221
+      },
+      "supporting_sentences": [
+        "13):\n\n* **Vietnam:** slight **decrease** in paddy area, but a **large increase** in multiple-cropping index from **178 → 191**; total rice-planted area **slightly increases**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8337982768175348,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 38,
+    "discard_reasons": {
+      "semantic_low": 58,
+      "long_answer": 2,
+      "dup_question": 13
+    },
+    "phase": {
+      "p1": 21,
+      "p2": 38,
+      "p3": 0
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/8.md"
+}

@@ -1,0 +1,954 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What are the hazard levels for regions experiencing more than 15 heatwave events per year?",
+      "answer": "Areas with >15 events per year are classified as strong hazard levels.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Methodology",
+        "segment_id": "7_3",
+        "char_start": 739,
+        "char_end": 911
+      },
+      "supporting_sentences": [
+        "Based on annual counts, areas with **>10**, **>15**, and **>20** events per year are classified as **general**, **strong**, and **super-strong** hazard levels, respectively"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9040381614143008,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of a heatwave according to Qin Dahe (2015)?",
+      "answer": "A heatwave is a weather process characterized by prolonged high temperatures that exceed the adaptive capacity of humans, animals, and plants.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Background",
+        "segment_id": "7_1",
+        "char_start": 0,
+        "char_end": 166
+      },
+      "supporting_sentences": [
+        "A **heatwave** is a weather process characterized by **prolonged high temperatures** that exceed the adaptive capacity of humans, animals, and plants (Qin Dahe, 2015)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9212027553375804,
+        "passed": true
+      }
+    },
+    {
+      "question": "What methodological approach helps reconcile regional differences in heatwave definitions?",
+      "answer": "Relative-threshold approaches combined with Earth big data are used to reconcile regional differences in heatwave definitions.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Background",
+        "segment_id": "7_1",
+        "char_start": 928,
+        "char_end": 1107
+      },
+      "supporting_sentences": [
+        "Earth big data combined with **relative-threshold** approaches can reconcile regional differences in heatwave definitions and provide consistent global maps of heatwave occurrence"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9072836143260521,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the indicator code for the SDG framework used to analyze heatwave extents and trends in this study?",
+      "answer": "SDG 13.1.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 12,
+        "char_end": 30
+      },
+      "supporting_sentences": [
+        "Using the **SDG 13"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6970685821001695,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which time range was analyzed for heatwave extents and trends in the study?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 103,
+        "char_end": 104
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did heatwaves change during the 2011–2020 period according to the study?",
+      "answer": "Heatwaves intensified and expanded in extent",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 304,
+        "char_end": 473
+      },
+      "supporting_sentences": [
+        "Notably, **heatwaves intensified and expanded in extent** during 2011–2020, with persistent extreme heat posing growing risks to **human health** and the **environment**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6574672654115888,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of global land shows an increasing trend in heatwave frequency over 2011–2020?",
+      "answer": "55%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "2) Trends and Hotspot Regions, 2011–2020",
+        "segment_id": "7_5",
+        "char_start": 8,
+        "char_end": 82
+      },
+      "supporting_sentences": [
+        "[](images/b02c4d32e09ff913e6459117f24407a66672f6227bfb04c5f1ecee5b931eb6cc"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.25859260628727165,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of the heatwave condition duration corresponding to 85% of global land coverage?",
+      "answer": "1/10 of the year",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 110,
+        "char_end": 125
+      },
+      "supporting_sentences": [
+        "jpg)\n**Figure 6"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.16806257671638897,
+        "passed": true
+      }
+    },
+    {
+      "question": "What dataset or time period is used for the probability statistics of heatwave days in Figure 6.1?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 48,
+        "char_end": 115
+      },
+      "supporting_sentences": [
+        "1** Mean intra-annual probability of heatwave occurrence, 2011–2020"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4060813160524659,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the maximum annual number of heatwaves in regions such as the southwestern United States, southern Europe, and northern Africa?",
+      "answer": "35",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 612,
+        "char_end": 686
+      },
+      "supporting_sentences": [
+        "[](images/7659dc54de86e66a5c26c821ca15d230898ef3807f831fd073a86a780d8807c5"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.39942411688193863,
+        "passed": true
+      }
+    },
+    {
+      "question": "How does heatwave occurrence in Southeast Asia and northern Europe compare to other regions in terms of variability?",
+      "answer": "Occurrence and distribution display notable interannual fluctuations",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 665,
+        "char_end": 780
+      },
+      "supporting_sentences": [
+        "In **Southeast Asia** and **northern Europe**, occurrence and distribution display notable interannual fluctuations"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7703347427983197,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the variable measured in the GHCN dataset from 1979 to 2020?",
+      "answer": "air temperature",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "7_2",
+        "char_start": 58,
+        "char_end": 158
+      },
+      "supporting_sentences": [
+        "* **2003–2020** global daily **land surface temperature** data; source: **Terra/Aqua** mission teams"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.29509561419721253,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the global daily land surface temperature fusion data from Princeton University?",
+      "answer": "1979–2009",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "7_2",
+        "char_start": 139,
+        "char_end": 146
+      },
+      "supporting_sentences": [
+        ", 2015)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4128695112160189,
+        "passed": true
+      }
+    },
+    {
+      "question": "For which years are the global population distribution gridded products available from GPWv4?",
+      "answer": "2010, 2015, 2020",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "7_2",
+        "char_start": 368,
+        "char_end": 375
+      },
+      "supporting_sentences": [
+        ", 2015)"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6067652767733771,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of global land experienced at least 36 hot days per year on average during 2011–2020?",
+      "answer": "85%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Key Findings",
+        "segment_id": "7_7",
+        "char_start": 165,
+        "char_end": 239
+      },
+      "supporting_sentences": [
+        "[](images/97c89c50e72f8059cfcdc4276483068efb566689b595666d8b9cc0d628004405"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3890884276166086,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range is covered by the data on population exposure to heatwaves under SDG 13.1.1?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 288,
+        "char_end": 289
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "How does the rate of people affected by general-level heatwaves compare to those affected by strong-level heatwaves during 2011–2020?",
+      "answer": "Approximately 6,300 persons per 100,000 were affected by general-level heatwaves, compared to about 1,200 persons per 100,000 by strong-level heatwaves, indicating a higher impact from general-level events.",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 244,
+        "char_end": 478
+      },
+      "supporting_sentences": [
+        "1** framework, this translates to: during **2011–2020**, approximately **6,300 persons per 100,000** were directly affected annually by **general-level** heatwaves, and about **1,200 persons per 100,000** by **strong-level** heatwaves"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8710768311821323,
+        "passed": true
+      }
+    },
+    {
+      "question": "In which year did high-temperature events near the Arctic in Eurasia and northern North America peak?",
+      "answer": "2019",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "2) Trends and Hotspot Regions, 2011–2020",
+        "segment_id": "7_5",
+        "char_start": 644,
+        "char_end": 646
+      },
+      "supporting_sentences": [
+        "2)"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5161375412801069,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the maximum annual number of heatwaves reported in regions around ±30° latitude?",
+      "answer": "35",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 612,
+        "char_end": 686
+      },
+      "supporting_sentences": [
+        "[](images/7659dc54de86e66a5c26c821ca15d230898ef3807f831fd073a86a780d8807c5"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.39942411688193863,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range was used to estimate the global land area experiencing heatwaves?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Key Findings",
+        "segment_id": "7_7",
+        "char_start": 150,
+        "char_end": 151
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the indicator number for measuring exposure to heatwaves under the SDG framework?",
+      "answer": "SDG 13.1.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 235,
+        "char_end": 253
+      },
+      "supporting_sentences": [
+        "Under the **SDG 13"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6918959841737506,
+        "passed": true
+      }
+    },
+    {
+      "question": "What dataset or time period is used to calculate the annual number of persons affected by heatwaves?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 288,
+        "char_end": 289
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "How many people globally are exposed to at least 10 heatwaves per year on average?",
+      "answer": "480 million",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 18,
+        "char_end": 38
+      },
+      "supporting_sentences": [
+        "47 million** and **1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.707911726357427,
+        "passed": true
+      }
+    },
+    {
+      "question": "What dataset sources are used in the analysis of heatwave events?",
+      "answer": "Satellite data and station data are used; satellite data detect spatial distribution and extent, while station data aid process analysis.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Methodology",
+        "segment_id": "7_3",
+        "char_start": 479,
+        "char_end": 595
+      },
+      "supporting_sentences": [
+        "Satellite data are used primarily to detect spatial distribution and extent, while station data aid process analysis"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9594024946691004,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which datasets were used to analyze heatwave extents and population exposure in the study?",
+      "answer": "Multi-source global temperature datasets",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 39,
+        "char_end": 309
+      },
+      "supporting_sentences": [
+        "1** framework and multi-source global temperature datasets, this study analyzed **2011–2020** heatwave extents and trends and **quantified population exposure** at different hazard levels, thereby informing **early warning** and **risk reduction** for heatwave disasters"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5188044429760901,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time period was analyzed for heatwave trends and population exposure in the study?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 103,
+        "char_end": 104
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset or time period is used to calculate the probability statistics of heatwave days?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 48,
+        "char_end": 115
+      },
+      "supporting_sentences": [
+        "1** Mean intra-annual probability of heatwave occurrence, 2011–2020"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4060813160524659,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of global land experiences hot conditions for 1/4 of the year during 2011–2020?",
+      "answer": "28%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 231,
+        "char_end": 305
+      },
+      "supporting_sentences": [
+        "[](images/7659dc54de86e66a5c26c821ca15d230898ef3807f831fd073a86a780d8807c5"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.33281769193630806,
+        "passed": true
+      }
+    },
+    {
+      "question": "How does heatwave occurrence in Southeast Asia and northern Europe compare to mid- to low-latitudes in terms of variability?",
+      "answer": "In Southeast Asia and northern Europe, occurrence and distribution display notable interannual fluctuations, whereas mid- to low-latitudes show recurring spatial patterns.",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "7",
+        "section": "1) Spatial Distribution of Heatwaves, 2011–2020",
+        "segment_id": "7_4",
+        "char_start": 618,
+        "char_end": 733
+      },
+      "supporting_sentences": [
+        "In **Southeast Asia** and **northern Europe**, occurrence and distribution display notable interannual fluctuations"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8504865375889786,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of a heatwave according to Qin Dahe (2015)?",
+      "answer": "A heatwave is a weather process characterized by prolonged high temperatures that exceed the adaptive capacity of humans, animals, and plants.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Background",
+        "segment_id": "7_1",
+        "char_start": 0,
+        "char_end": 166
+      },
+      "supporting_sentences": [
+        "A **heatwave** is a weather process characterized by **prolonged high temperatures** that exceed the adaptive capacity of humans, animals, and plants (Qin Dahe, 2015)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9212027553375804,
+        "passed": true
+      }
+    },
+    {
+      "question": "What methodological approach helps reconcile regional differences in heatwave definitions?",
+      "answer": "Relative-threshold approaches combined with Earth big data are used to reconcile regional differences in heatwave definitions.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Background",
+        "segment_id": "7_1",
+        "char_start": 928,
+        "char_end": 1107
+      },
+      "supporting_sentences": [
+        "Earth big data combined with **relative-threshold** approaches can reconcile regional differences in heatwave definitions and provide consistent global maps of heatwave occurrence"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9072836143260521,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the indicator code for the SDG framework used in the study on heatwaves?",
+      "answer": "SDG 13.1.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 12,
+        "char_end": 30
+      },
+      "supporting_sentences": [
+        "Using the **SDG 13"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6970685821001695,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which time period was analyzed for heatwave extents and trends in the study?",
+      "answer": "2011–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 103,
+        "char_end": 104
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35859722043133513,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did heatwaves change during the 2011–2020 period according to the study?",
+      "answer": "Heatwaves intensified and expanded in extent",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Discussion and Outlook",
+        "segment_id": "7_8",
+        "char_start": 304,
+        "char_end": 473
+      },
+      "supporting_sentences": [
+        "Notably, **heatwaves intensified and expanded in extent** during 2011–2020, with persistent extreme heat posing growing risks to **human health** and the **environment**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6574672654115888,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of global land shows an increasing trend in heatwave frequency over 2011–2020?",
+      "answer": "55%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "2) Trends and Hotspot Regions, 2011–2020",
+        "segment_id": "7_5",
+        "char_start": 8,
+        "char_end": 82
+      },
+      "supporting_sentences": [
+        "[](images/b02c4d32e09ff913e6459117f24407a66672f6227bfb04c5f1ecee5b931eb6cc"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.25859260628727165,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the average percentage of global land experiencing ≥ 36 hot days per year during 2011–2020?",
+      "answer": "85%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Key Findings",
+        "segment_id": "7_7",
+        "char_start": 165,
+        "char_end": 239
+      },
+      "supporting_sentences": [
+        "[](images/97c89c50e72f8059cfcdc4276483068efb566689b595666d8b9cc0d628004405"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3890884276166086,
+        "passed": true
+      }
+    },
+    {
+      "question": "How many people were directly affected by strong heatwaves per 100,000 during 2011–2020 under SDG 13.1.1?",
+      "answer": "1,200",
+      "category": "value",
+      "source_span": {
+        "doc_id": "7",
+        "section": "Key Findings",
+        "segment_id": "7_7",
+        "char_start": 410,
+        "char_end": 411
+      },
+      "supporting_sentences": [
+        "1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5542490150954199,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the indicator number under SDG for measuring heatwave exposure as mentioned in the report?",
+      "answer": "SDG 13.1.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 235,
+        "char_end": 253
+      },
+      "supporting_sentences": [
+        "Under the **SDG 13"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6918959841737506,
+        "passed": true
+      }
+    },
+    {
+      "question": "How many people globally are exposed to at least 15 heatwaves per year on average?",
+      "answer": "87.47 million",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "7",
+        "section": "3) Population Exposed to Heatwave Hazards",
+        "segment_id": "7_6",
+        "char_start": 108,
+        "char_end": 128
+      },
+      "supporting_sentences": [
+        "47 million** and **1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6995592458327825,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 39,
+    "discard_reasons": {
+      "semantic_low": 38,
+      "dup_question": 16
+    },
+    "phase": {
+      "p1": 26,
+      "p2": 39,
+      "p3": 0
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/7.md"
+}

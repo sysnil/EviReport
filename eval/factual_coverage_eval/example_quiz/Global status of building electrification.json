@@ -1,0 +1,809 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What is the spatial resolution of the VIIRS night lights data used in the study?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 15,
+        "char_end": 28
+      },
+      "supporting_sentences": [
+        "95%** to **98"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3697027479632267,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the overall accuracy of the building-level electrification product based on validation with over 10,000 random samples?",
+      "answer": "98.10%",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 256,
+        "char_end": 258
+      },
+      "supporting_sentences": [
+        "1)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4225010825856006,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method is used to classify building electrification status based on VIIRS night-light data?",
+      "answer": "A threshold-based classification on the VIIRS night-light histograms is used to maximize separability between electrified and non-electrified samples.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Methodology",
+        "segment_id": "5_3",
+        "char_start": 559,
+        "char_end": 685
+      },
+      "supporting_sentences": [
+        "Using **2/3** of the samples, we apply a **threshold-based classification** on the VIIRS night-light histograms (Elvidge et al"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8661766080053025,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the building-electrification datasets produced for SDG 7.1?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 125,
+        "char_end": 144
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.18974102298925982,
+        "passed": true
+      }
+    },
+    {
+      "question": "In how many countries/regions did power-plant additions lead to reductions in non-electrified area?",
+      "answer": "117",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 556,
+        "char_end": 575
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.30821031268308213,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the global datasets for building electrification status?",
+      "answer": "500 m",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 53,
+        "char_end": 96
+      },
+      "supporting_sentences": [
+        "62 km²**, with the electrified share up **1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24219072733037514,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to assess building electrification status?",
+      "answer": "Remote sensing method",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 16,
+        "char_end": 129
+      },
+      "supporting_sentences": [
+        "More than **half** of the places with rising **non-electrified** shares are affected by **fragility or conflict**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.1974101551404609,
+        "passed": true
+      }
+    },
+    {
+      "question": "By how many square kilometers did the electrified building area increase from 2014 to 2020?",
+      "answer": "29,108.62 km²",
+      "category": "value",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 265,
+        "char_end": 308
+      },
+      "supporting_sentences": [
+        "62 km²**, with the electrified share up **1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6070559600676727,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of the remote sensing approach used to identify building electrification status?",
+      "answer": "A remote sensing approach that leverages the significant difference in night-light brightness between electrified and non-electrified buildings.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Methodology",
+        "segment_id": "5_3",
+        "char_start": 0,
+        "char_end": 213
+      },
+      "supporting_sentences": [
+        "We propose a **remote sensing approach** to identify building electrification status by leveraging the **significant difference in night-light brightness** between **electrified** and **non-electrified** buildings"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9174729181576722,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to obtain global building data for sampling electrified and non-electrified building pixels?",
+      "answer": "EU global building data (Corbane et al., 2018).",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Methodology",
+        "segment_id": "5_3",
+        "char_start": 215,
+        "char_end": 259
+      },
+      "supporting_sentences": [
+        "Using EU global building data (Corbane et al"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9276275708622593,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the building-electrification datasets produced for SDG 7.1?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 125,
+        "char_end": 144
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.18974102298925982,
+        "passed": true
+      }
+    },
+    {
+      "question": "In how many countries/regions did power-plant additions lead to reductions in non-electrified area?",
+      "answer": "117",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 556,
+        "char_end": 575
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.30821031268308213,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the global datasets for building electrification status?",
+      "answer": "500 m",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 53,
+        "char_end": 96
+      },
+      "supporting_sentences": [
+        "62 km²**, with the electrified share up **1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24219072733037514,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to assess building electrification status?",
+      "answer": "Remote sensing method",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 16,
+        "char_end": 129
+      },
+      "supporting_sentences": [
+        "More than **half** of the places with rising **non-electrified** shares are affected by **fragility or conflict**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.1974101551404609,
+        "passed": true
+      }
+    },
+    {
+      "question": "By how many percentage points did the electrified building share increase globally from 2014 to 2020?",
+      "answer": "1.73 percentage points",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 314,
+        "char_end": 381
+      },
+      "supporting_sentences": [
+        "73 percentage points**; **117** countries/regions saw notable gains"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6001296287015216,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the VIIRS night lights data used in the study?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 15,
+        "char_end": 28
+      },
+      "supporting_sentences": [
+        "95%** to **98"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3697027479632267,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the overall accuracy of the building-level electrification validation using over 10,000 random samples?",
+      "answer": "98.10%",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 256,
+        "char_end": 258
+      },
+      "supporting_sentences": [
+        "1)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4225010825856006,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target of SDG 7.1?",
+      "answer": "Ensure universal access to affordable, reliable and modern energy services by 2030.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Corresponding Target",
+        "segment_id": "5_0",
+        "char_start": 12,
+        "char_end": 98
+      },
+      "supporting_sentences": [
+        "1** Ensure universal access to affordable, reliable and modern energy services by 2030"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.9518354679602733,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit for the SDG 7.1 indicator mentioned in the report?",
+      "answer": "Electrification rate",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Background",
+        "segment_id": "5_1",
+        "char_start": 166,
+        "char_end": 326
+      },
+      "supporting_sentences": [
+        "**Electrification rate**—an SDG 7 indicator—reflects the extent of electricity access; timely and accurate data are crucial for tracking progress toward **SDG 7"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5839139666452418,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to monitor building electrification status, and what are its spatial and temporal details?",
+      "answer": "Global 500 m building-level electrification datasets for 2014 and 2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Background",
+        "segment_id": "5_1",
+        "char_start": 642,
+        "char_end": 904
+      },
+      "supporting_sentences": [
+        "To address these issues, this case produced **global 500 m building-level electrification datasets for 2014 and 2020**, proposed a new **remote sensing–based method** to monitor building electrification status, and analyzed spatial patterns and changes over time"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.8190492223696989,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the estimated number of people worldwide without access to electricity as of 2020?",
+      "answer": "733 million",
+      "category": "value",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Background",
+        "segment_id": "5_1",
+        "char_start": 97,
+        "char_end": 186
+      },
+      "supporting_sentences": [
+        "As of **2020**, about **733 million** people worldwide still lacked access to electricity"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.46276543363095685,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the name of the EU Global Human Settlement Layer building raster layer?",
+      "answer": "GHS-BUILT",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "5_2",
+        "char_start": 71,
+        "char_end": 84
+      },
+      "supporting_sentences": [
+        "[https://ghsl"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.43610251444842596,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the source for national electrification statistics used in the report?",
+      "answer": "World Bank",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "5_2",
+        "char_start": 349,
+        "char_end": 358
+      },
+      "supporting_sentences": [
+        "worldbank"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.919609194915868,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial data type of the EU GHSL layer mentioned in the report?",
+      "answer": "Raster layer",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "5_2",
+        "char_start": 55,
+        "char_end": 138
+      },
+      "supporting_sentences": [
+        "* **EU Global Human Settlement Layer (GHSL)** building raster layer (**GHS-BUILT**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4367854843234331,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to identify building locations globally?",
+      "answer": "EU global building data (Corbane et al., 2018)",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Methodology",
+        "segment_id": "5_3",
+        "char_start": 221,
+        "char_end": 265
+      },
+      "supporting_sentences": [
+        "Using EU global building data (Corbane et al"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.9371249665027757,
+        "passed": true
+      }
+    },
+    {
+      "question": "What years do the global building electrification maps cover?",
+      "answer": "2014 and 2020",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Methodology",
+        "segment_id": "5_3",
+        "char_start": 1090,
+        "char_end": 1098
+      },
+      "supporting_sentences": [
+        ", 2022a)"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.47080012155362566,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the VIIRS night lights data used in the study?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 15,
+        "char_end": 28
+      },
+      "supporting_sentences": [
+        "95%** to **98"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3697027479632267,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the overall accuracy of the building-level electrification product based on validation with over 10,000 random samples?",
+      "answer": "98.10%",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 256,
+        "char_end": 258
+      },
+      "supporting_sentences": [
+        "1)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4225010825856006,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the share of electrified building area in 2020?",
+      "answer": "98.68%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Results and Analysis",
+        "segment_id": "5_4",
+        "char_start": 939,
+        "char_end": 954
+      },
+      "supporting_sentences": [
+        "68%** (Figure 4"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6578996989394545,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the global datasets for building electrification status?",
+      "answer": "500 m",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 53,
+        "char_end": 96
+      },
+      "supporting_sentences": [
+        "62 km²**, with the electrified share up **1"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24219072733037514,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to assess building electrification status?",
+      "answer": "Remote sensing method",
+      "category": "method",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Key Findings",
+        "segment_id": "5_5",
+        "char_start": 16,
+        "char_end": 129
+      },
+      "supporting_sentences": [
+        "More than **half** of the places with rising **non-electrified** shares are affected by **fragility or conflict**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.1974101551404609,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the building-electrification datasets produced for SDG 7.1?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 125,
+        "char_end": 144
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.18974102298925982,
+        "passed": true
+      }
+    },
+    {
+      "question": "In how many countries/regions did power-plant additions lead to reductions in non-electrified area?",
+      "answer": "117",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "5",
+        "section": "Discussion and Outlook",
+        "segment_id": "5_6",
+        "char_start": 556,
+        "char_end": 575
+      },
+      "supporting_sentences": [
+        "Focusing on **SDG 7"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.30821031268308213,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 33,
+    "discard_reasons": {
+      "semantic_low": 12
+    },
+    "phase": {
+      "p1": 8,
+      "p2": 17,
+      "p3": 33
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/5.md"
+}

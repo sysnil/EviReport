@@ -1,0 +1,978 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What percentage of soybean growing areas in Africa show significant yield increases between 2010 and 2020?",
+      "answer": "60.2%",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "3",
+        "section": "2) Spatiotemporal Patterns of Food Production (2010–2020)",
+        "segment_id": "3_5",
+        "char_start": 1194,
+        "char_end": 1213
+      },
+      "supporting_sentences": [
+        "90% (wheat)**, **11"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35273869075326764,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the international food security benchmark for per-capita grain production?",
+      "answer": "400 kg/person/year",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "1) Trends in National Total and Per-Capita Grain Production (2010–2020)",
+        "segment_id": "3_4",
+        "char_start": 1293,
+        "char_end": 1306
+      },
+      "supporting_sentences": [
+        "0% per year**"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.43600909604615523,
+        "passed": true
+      }
+    },
+    {
+      "question": "What was the annual growth rate of per-capita grain production in Southern Africa from 2010 to 2020?",
+      "answer": "−2.0% per year",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "3",
+        "section": "1) Trends in National Total and Per-Capita Grain Production (2010–2020)",
+        "segment_id": "3_4",
+        "char_start": 914,
+        "char_end": 927
+      },
+      "supporting_sentences": [
+        "0% per year**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7233448446473345,
+        "passed": true
+      }
+    },
+    {
+      "question": "How many levels were used to classify Africa’s food security status based on 2020 per-capita production and 2010–2020 trend?",
+      "answer": "Nine levels",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "1) Trends in National Total and Per-Capita Grain Production (2010–2020)",
+        "segment_id": "3_4",
+        "char_start": 1621,
+        "char_end": 1639
+      },
+      "supporting_sentences": [
+        "3%**, respectively"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.22470622552369235,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range for the spatiotemporal analysis of African food production in the report?",
+      "answer": "2010–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 142,
+        "char_end": 143
+      },
+      "supporting_sentences": [
+        "2"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.42312911926726554,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which model is used to produce gridded distributions of crop yields in the study?",
+      "answer": "data-driven spatial allocation model",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 161,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6471326906289618,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of wheat growing areas are classified as low-yield vulnerable zones?",
+      "answer": "around 60%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 1094,
+        "char_end": 1118
+      },
+      "supporting_sentences": [
+        "Key findings include:\n\n1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.21689631096601433,
+        "passed": true
+      }
+    },
+    {
+      "question": "How do yield trends for maize, rice, and soybean compare to wheat across Africa from 2010 to 2020?",
+      "answer": "yields of maize, rice, and soybean show overall significant upward trends, while wheat is generally stable",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 921,
+        "char_end": 1187
+      },
+      "supporting_sentences": [
+        "Spatially, yields of **maize, rice, and soybean** show **overall significant upward trends**, while **wheat** is generally **stable**; approximately **half of maize** and **around 60%** of **wheat, rice, and soybean** growing areas are **low-yield vulnerable zones**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8691325116801902,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the analysis of African food production and grain yield trends?",
+      "answer": "2010–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Key Findings",
+        "segment_id": "3_6",
+        "char_start": 64,
+        "char_end": 138
+      },
+      "supporting_sentences": [
+        "[](images/b51027a45443dfa89af8ac0daf100f27157ad74ea2f271a2b2293c50092ba27b"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3196999131537545,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which crops were included in the data-driven gridded yield model for Africa?",
+      "answer": "maize, wheat, rice, and soybean",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Key Findings",
+        "segment_id": "3_6",
+        "char_start": 438,
+        "char_end": 637
+      },
+      "supporting_sentences": [
+        "* Developed a **data-driven gridded yield model**, quantifying the **spatial distributions** and **temporal trends** of **maize, wheat, rice, and soybean** yields across African countries (2010–2020)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4485149126906847,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did total and per-capita grain production trends change in West, Central, and East Africa from 2010 to 2020?",
+      "answer": "significant growth",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Key Findings",
+        "segment_id": "3_6",
+        "char_start": 167,
+        "char_end": 329
+      },
+      "supporting_sentences": [
+        "Results show **significant growth** in **West, Central, and East Africa**, yet **self-sufficiency goals** remain distant and pressure to achieve **SDG 2** is high"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.42999441420498036,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of analysis for the national scale in the study of African food production?",
+      "answer": "Country",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 266,
+        "char_end": 391
+      },
+      "supporting_sentences": [
+        "We characterize spatiotemporal patterns of African food production during **2010–2020** at **two scales: national and pixel**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24718180665810732,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to model the relationships between crop yields and agro-meteorological variables at the pixel scale?",
+      "answer": "Random forest",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 371,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "Linear trend fitting at the pixel level then quantified temporal trends in yields of the four crops"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2764078639035963,
+        "passed": true
+      }
+    },
+    {
+      "question": "In which region does the paragraph indicate the greatest difficulty in achieving SDG 2?",
+      "answer": "Sub-Saharan Africa",
+      "category": "value",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Background",
+        "segment_id": "3_1",
+        "char_start": 35,
+        "char_end": 143
+      },
+      "supporting_sentences": [
+        "The African continent—especially **Sub-Saharan Africa**—faces the greatest difficulty in achieving **SDG 2**"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5732458951715694,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 2.3?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Corresponding SDG Target",
+        "segment_id": "3_0",
+        "char_start": 15,
+        "char_end": 22
+      },
+      "supporting_sentences": [
+        "**SDG 2"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.36408264545482993,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which groups are specifically mentioned as targets of SDG 2.3?",
+      "answer": "women, indigenous peoples, family farmers, pastoralists, and fishers",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Corresponding SDG Target",
+        "segment_id": "3_0",
+        "char_start": 114,
+        "char_end": 480
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, particularly women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6294349215541856,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the means specified in SDG 2.3 to achieve increased productivity and incomes?",
+      "answer": "secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Corresponding SDG Target",
+        "segment_id": "3_0",
+        "char_start": 202,
+        "char_end": 568
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, particularly women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6478699006815335,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to monitor precipitation, air temperature, radiation, and potential biomass globally?",
+      "answer": "CropWatch global agricultural monitoring cloud platform",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "3_2",
+        "char_start": 139,
+        "char_end": 266
+      },
+      "supporting_sentences": [
+        "* **CropWatch global agricultural monitoring cloud platform:** precipitation, air temperature, radiation, and potential biomass"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7834608620437757,
+        "passed": true
+      }
+    },
+    {
+      "question": "What time range does the FAO statistics cover for grain production data?",
+      "answer": "2010–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "3_2",
+        "char_start": 20,
+        "char_end": 94
+      },
+      "supporting_sentences": [
+        "[](images/fd5e42d91a4f00c38bed8bb71938adea0c6c35799a9f817c3c6024c7fb9711bc"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.22816479330318096,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which crops are included in the FAO statistics on total grain production, harvested area, and production per area?",
+      "answer": "Maize, rice, wheat, and soybean",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "3_2",
+        "char_start": 100,
+        "char_end": 233
+      },
+      "supporting_sentences": [
+        "* **FAO statistics (2010–2020):** total grain production, harvested area, and production/area for **maize, rice, wheat, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7070069428688268,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of soybean growing areas in Africa show significant yield increases according to the linear trend analysis?",
+      "answer": "60.2%",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "3",
+        "section": "2) Spatiotemporal Patterns of Food Production (2010–2020)",
+        "segment_id": "3_5",
+        "char_start": 1194,
+        "char_end": 1213
+      },
+      "supporting_sentences": [
+        "90% (wheat)**, **11"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.35273869075326764,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which crops are included in the gridded yield analysis for Africa?",
+      "answer": "maize, wheat, rice, and soybean",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 296,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.562746756893685,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model is used to produce spatially distributed yield estimates?",
+      "answer": "data-driven spatial allocation model",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 161,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6471326906289618,
+        "passed": true
+      }
+    },
+    {
+      "question": "What type of model was developed to quantify spatial and temporal trends in crop yields across Africa?",
+      "answer": "data-driven gridded yield model",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Key Findings",
+        "segment_id": "3_6",
+        "char_start": 332,
+        "char_end": 531
+      },
+      "supporting_sentences": [
+        "* Developed a **data-driven gridded yield model**, quantifying the **spatial distributions** and **temporal trends** of **maize, wheat, rice, and soybean** yields across African countries (2010–2020)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7443149796514951,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the means through which SDG 2.3 aims to achieve its objective?",
+      "answer": "secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Corresponding SDG Target",
+        "segment_id": "3_0",
+        "char_start": 202,
+        "char_end": 568
+      },
+      "supporting_sentences": [
+        "3** By 2030, double the agricultural productivity and incomes of small-scale food producers, particularly women, indigenous peoples, family farmers, pastoralists, and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets, and opportunities for value addition and non-farm employment"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6478699006815335,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the two spatial scales used to analyze food production in Africa?",
+      "answer": "National and pixel",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 105,
+        "char_end": 230
+      },
+      "supporting_sentences": [
+        "We characterize spatiotemporal patterns of African food production during **2010–2020** at **two scales: national and pixel**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38111950845474335,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which method was used to analyze trends in total grain production and per-capita grain production at the national scale?",
+      "answer": "Linear trend fitting",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 149,
+        "char_end": 248
+      },
+      "supporting_sentences": [
+        "Linear trend fitting at the pixel level then quantified temporal trends in yields of the four crops"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5976470612704267,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model was used at the pixel scale to relate crop yields to agro-meteorological indices, NPP, and LAI?",
+      "answer": "Random forest",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 371,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "Linear trend fitting at the pixel level then quantified temporal trends in yields of the four crops"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2764078639035963,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the annual growth rates of grain output from 2010 to 2020 for West, East, and Central Africa, respectively?",
+      "answer": "4.0%, 4.8%, and 5.3%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "3",
+        "section": "1) Trends in National Total and Per-Capita Grain Production (2010–2020)",
+        "segment_id": "3_4",
+        "char_start": 367,
+        "char_end": 376
+      },
+      "supporting_sentences": [
+        "8%, and 5"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6927790644901161,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which crops are included in the gridded yield analysis using the data-driven spatial allocation model?",
+      "answer": "maize, wheat, rice, and soybean",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 296,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.562746756893685,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the two spatial scales used to analyze African food production in the study?",
+      "answer": "National and pixel",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 105,
+        "char_end": 230
+      },
+      "supporting_sentences": [
+        "We characterize spatiotemporal patterns of African food production during **2010–2020** at **two scales: national and pixel**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38111950845474335,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which method was used to analyze trends in total grain production and per-capita grain production at the national scale?",
+      "answer": "Linear trend fitting",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 149,
+        "char_end": 248
+      },
+      "supporting_sentences": [
+        "Linear trend fitting at the pixel level then quantified temporal trends in yields of the four crops"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5976470612704267,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model was used to relate maize, wheat, rice, and soybean yields to agro-meteorological indices at the pixel scale?",
+      "answer": "Random forest",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 371,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "Linear trend fitting at the pixel level then quantified temporal trends in yields of the four crops"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2764078639035963,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the spatialized yield maps for maize, wheat, rice, and soybean?",
+      "answer": "2010–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Methodology",
+        "segment_id": "3_3",
+        "char_start": 76,
+        "char_end": 201
+      },
+      "supporting_sentences": [
+        "We characterize spatiotemporal patterns of African food production during **2010–2020** at **two scales: national and pixel**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4413850509597971,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the spatiotemporal analysis of African food production?",
+      "answer": "2010–2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 142,
+        "char_end": 143
+      },
+      "supporting_sentences": [
+        "2"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.42312911926726554,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which crops are included in the gridded yield analysis for Africa?",
+      "answer": "maize, wheat, rice, and soybean",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 296,
+        "char_end": 470
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.562746756893685,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model is used to produce continent-wide distributions of crop yields?",
+      "answer": "data-driven spatial allocation model",
+      "category": "method",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 161,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "The **data-driven spatial allocation model** enables gridding of statistical yields, producing continent-wide distributions and trends for **maize, wheat, rice, and soybean**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6471326906289618,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of wheat, rice, and soybean growing areas are classified as low-yield vulnerable zones?",
+      "answer": "around 60%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Discussion and Outlook",
+        "segment_id": "3_7",
+        "char_start": 1094,
+        "char_end": 1118
+      },
+      "supporting_sentences": [
+        "Key findings include:\n\n1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.21689631096601433,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the definition of the food insecurity level that Africa has the highest share of globally, according to the FAO’s sustainability assessments?",
+      "answer": "Moderate-to-severe food insecurity",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Background",
+        "segment_id": "3_1",
+        "char_start": 429,
+        "char_end": 596
+      },
+      "supporting_sentences": [
+        "According to FAO’s sustainability assessments, Africa has the highest share of populations experiencing **moderate-to-severe** and **severe food insecurity** worldwide"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6597075324383854,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which datasets are used for vegetation indicators in the report?",
+      "answer": "MODIS NPP and LAI datasets.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "3",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "3_2",
+        "char_start": 264,
+        "char_end": 315
+      },
+      "supporting_sentences": [
+        "* **MODIS** vegetation **NPP** and **LAI** datasets"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8986415600903049,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 40,
+    "discard_reasons": {
+      "semantic_low": 27,
+      "dup_question": 16
+    },
+    "phase": {
+      "p1": 30,
+      "p2": 40,
+      "p3": 0
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/3.md"
+}

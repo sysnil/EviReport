@@ -1,0 +1,978 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What is the key concept evaluated to assess urban land-use efficiency according to the paragraph?",
+      "answer": "Urban land-use efficiency",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Background",
+        "segment_id": "6_1",
+        "char_start": 228,
+        "char_end": 279
+      },
+      "supporting_sentences": [
+        "Therefore, beyond traditional land-cover metrics (e"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3876659467955875,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit for NTL brightness in Figure 5.6?",
+      "answer": "The paragraph does not specify the unit for NTL brightness.",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Results and Analysis",
+        "segment_id": "6_6",
+        "char_start": 3051,
+        "char_end": 3077
+      },
+      "supporting_sentences": [
+        ") influence NTL brightness"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9095553274778085,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to support finer-grained urbanization analyses at the city scale?",
+      "answer": "A long time-series NTL dataset is used to support finer-grained urbanization analyses at the city scale.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Results and Analysis",
+        "segment_id": "6_6",
+        "char_start": 584,
+        "char_end": 760
+      },
+      "supporting_sentences": [
+        "At the **city scale**, the long time-series NTL dataset supports finer-grained urbanization analyses, including **road networks** and **urban spatial structure** identification"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8967657104407283,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the R² value for Model 6 in 2020 when evaluating land-use efficiency?",
+      "answer": "98.1%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Results and Analysis",
+        "segment_id": "6_6",
+        "char_start": 2518,
+        "char_end": 2535
+      },
+      "supporting_sentences": [
+        "1% |           67"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5848047244126462,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the global 'VIIRS-like' NTL time series produced in the study?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Discussion and Outlook",
+        "segment_id": "6_8",
+        "char_start": 51,
+        "char_end": 269
+      },
+      "supporting_sentences": [
+        "Using two mainstream NTL datasets, we produced a **2000–2021 global “VIIRS-like” NTL time series** and, for the first time, introduced **land-cover spatial combination** features into **land-use efficiency evaluation**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2751268730216039,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are two future research goals mentioned in the report regarding land-cover and urban development?",
+      "answer": "To probe how specific land-cover combinations contribute to NTL brightness and to quantify their land-use efficiency to support new-type urbanization and sustainable city development.",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Discussion and Outlook",
+        "segment_id": "6_8",
+        "char_start": 406,
+        "char_end": 654
+      },
+      "supporting_sentences": [
+        "Future work will further probe how **specific land-cover combinations** contribute to NTL brightness, quantify their **land-use efficiency**, and provide robust data-driven evidence for **new-type urbanization** and **sustainable city development**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9090163492330604,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of analysis used in the study?",
+      "answer": "Parcel",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 126,
+        "char_end": 135
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3950605134726934,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model was applied to evaluate the impact of spatial combination features on land-use efficiency accuracy?",
+      "answer": "XGBoost",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 386,
+        "char_end": 395
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2729661062974311,
+        "passed": true
+      }
+    },
+    {
+      "question": "What proxy was used for urbanization level in the study?",
+      "answer": "Parcel-level total NTL brightness",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 176,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "Using the **parcel** as the unit of analysis, we:\n\n* Treated **parcel-level total NTL brightness** as the proxy for **urbanization level** (dependent variable)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6112230155919591,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the annual VIIRS composites used in the study?",
+      "answer": "2012–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 6,
+        "char_end": 13
+      },
+      "supporting_sentences": [
+        ", 2021)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6785230055667654,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the purpose of using the 2012–2013 overlap period between DMSP-OLS and VIIRS?",
+      "answer": "To train an improved autoencoder to learn the cross-sensor relationship and calibrate the DMSP-OLS data into 'VIIRS-like' NTL.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 111,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "Using the **2012–2013** overlap between **DMSP-OLS** and **VIIRS**, we trained an **improved autoencoder** to learn the cross-sensor relationship and **calibrated** the **2000–2012 DMSP-OLS** series into **“VIIRS-like” NTL**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9140826099897817,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the total time span of the merged global NTL dataset after calibration and combination of DMSP-OLS and VIIRS data?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 478,
+        "char_end": 485
+      },
+      "supporting_sentences": [
+        ", 2021)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6595446746533266,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator was studied in relation to land-cover spatial combinations?",
+      "answer": "SDG 11.3.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 104,
+        "char_end": 113
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24504315473079813,
+        "passed": true
+      }
+    },
+    {
+      "question": "What factor is identified as critical in land-use efficiency studies according to the report?",
+      "answer": "Land-cover spatial combinations",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 151,
+        "char_end": 241
+      },
+      "supporting_sentences": [
+        ", **land-cover spatial combinations are a critical factor** in land-use efficiency studies"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7728370093999535,
+        "passed": true
+      }
+    },
+    {
+      "question": "What type of dataset was produced for analyzing urbanization processes?",
+      "answer": "A global 'VIIRS-like' NTL dataset",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 0,
+        "char_end": 60
+      },
+      "supporting_sentences": [
+        "* Produced a **global “VIIRS-like” NTL dataset (2000–2021)**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9079893152017344,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the term used to describe the evaluation of how efficiently urban areas utilize land resources?",
+      "answer": "urban land-use efficiency",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Background",
+        "segment_id": "6_1",
+        "char_start": 228,
+        "char_end": 279
+      },
+      "supporting_sentences": [
+        "Therefore, beyond traditional land-cover metrics (e"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38366220984448396,
+        "passed": true
+      }
+    },
+    {
+      "question": "Why are DMSP-OLS and NPP-VIIRS data not suitable for direct comparison in long time-series assessments of land-use efficiency?",
+      "answer": "Differences in data quality and time coverage between DMSP-OLS and NPP-VIIRS mean they are not directly comparable.",
+      "category": "limitation",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Background",
+        "segment_id": "6_1",
+        "char_start": 485,
+        "char_end": 756
+      },
+      "supporting_sentences": [
+        "Nighttime light (NTL) remote sensing offers a promising pathway, yet differences in data quality and time coverage between **DMSP-OLS** and **NPP-VIIRS** mean they are **not directly comparable**, limiting their use for long time-series assessments of land-use efficiency"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "limitation"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.824033833169679,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used to support urbanization analyses at the city scale?",
+      "answer": "A long time-series NTL dataset is used to support finer-grained urbanization analyses at the city scale.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Results and Analysis",
+        "segment_id": "6_6",
+        "char_start": 584,
+        "char_end": 760
+      },
+      "supporting_sentences": [
+        "At the **city scale**, the long time-series NTL dataset supports finer-grained urbanization analyses, including **road networks** and **urban spatial structure** identification"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8967657104407283,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the R² value for Model 6 in 2020 according to Table 5.2?",
+      "answer": "98.1%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Results and Analysis",
+        "segment_id": "6_6",
+        "char_start": 2518,
+        "char_end": 2535
+      },
+      "supporting_sentences": [
+        "1% |           67"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5848047244126462,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the global 'VIIRS-like' NTL dataset produced?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 48,
+        "char_end": 108
+      },
+      "supporting_sentences": [
+        "* Produced a **global “VIIRS-like” NTL dataset (2000–2021)**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.44102931740102486,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator was studied in relation to land-cover spatial combinations?",
+      "answer": "SDG 11.3.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 104,
+        "char_end": 113
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.24504315473079813,
+        "passed": true
+      }
+    },
+    {
+      "question": "What factor is identified as critical in land-use efficiency studies according to the report?",
+      "answer": "Land-cover spatial combinations",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 151,
+        "char_end": 241
+      },
+      "supporting_sentences": [
+        ", **land-cover spatial combinations are a critical factor** in land-use efficiency studies"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.7728370093999535,
+        "passed": true
+      }
+    },
+    {
+      "question": "What type of dataset was produced to support the analysis of urbanization processes?",
+      "answer": "Global 'VIIRS-like' NTL dataset",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Key Findings",
+        "segment_id": "6_7",
+        "char_start": 0,
+        "char_end": 60
+      },
+      "supporting_sentences": [
+        "* Produced a **global “VIIRS-like” NTL dataset (2000–2021)**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9001869058880672,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the global 'VIIRS-like' NTL time series produced in the study?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Discussion and Outlook",
+        "segment_id": "6_8",
+        "char_start": 51,
+        "char_end": 269
+      },
+      "supporting_sentences": [
+        "Using two mainstream NTL datasets, we produced a **2000–2021 global “VIIRS-like” NTL time series** and, for the first time, introduced **land-cover spatial combination** features into **land-use efficiency evaluation**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2751268730216039,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the annual VIIRS composites used in the study?",
+      "answer": "2012–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 6,
+        "char_end": 13
+      },
+      "supporting_sentences": [
+        ", 2021)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6785230055667654,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to compute the annual VIIRS composites from monthly VIIRS NTL data?",
+      "answer": "The median of monthly VIIRS NTL data was taken.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 0,
+        "char_end": 109
+      },
+      "supporting_sentences": [
+        "For **2012–2021**, we computed **annual VIIRS composites** by taking the **median** of monthly VIIRS NTL data"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8468283906032817,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the purpose of using the 2012–2013 overlap period between DMSP-OLS and VIIRS?",
+      "answer": "To train an improved autoencoder to learn the cross-sensor relationship and calibrate the DMSP-OLS data into 'VIIRS-like' NTL.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 111,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "Using the **2012–2013** overlap between **DMSP-OLS** and **VIIRS**, we trained an **improved autoencoder** to learn the cross-sensor relationship and **calibrated** the **2000–2012 DMSP-OLS** series into **“VIIRS-like” NTL**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9140826099897817,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the final time span of the merged global NTL dataset after calibration and combination?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 478,
+        "char_end": 485
+      },
+      "supporting_sentences": [
+        ", 2021)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6595446746533266,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of analysis used in the study?",
+      "answer": "parcel",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 126,
+        "char_end": 135
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4372502942685532,
+        "passed": true
+      }
+    },
+    {
+      "question": "What model was applied to evaluate the impact of spatial combination features on land-use efficiency accuracy?",
+      "answer": "XGBoost",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 386,
+        "char_end": 395
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2729661062974311,
+        "passed": true
+      }
+    },
+    {
+      "question": "What proxy was used for urbanization level in the study?",
+      "answer": "parcel-level total NTL brightness",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 176,
+        "char_end": 335
+      },
+      "supporting_sentences": [
+        "Using the **parcel** as the unit of analysis, we:\n\n* Treated **parcel-level total NTL brightness** as the proxy for **urbanization level** (dependent variable)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6100653275229556,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the target year for achieving SDG 11.3?",
+      "answer": "2030",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Corresponding Target",
+        "segment_id": "6_0",
+        "char_start": 166,
+        "char_end": 240
+      },
+      "supporting_sentences": [
+        "[](images/dad520332626c92bef92e5a934da25651a2df27a53917df4b2e1e635e3bdf9d1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3205292163590524,
+        "passed": true
+      }
+    },
+    {
+      "question": "What does SDG 11.3 aim to strengthen?",
+      "answer": "Inclusive and sustainable urbanization and capacity for participatory, integrated and sustainable human settlement planning and management",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Corresponding Target",
+        "segment_id": "6_0",
+        "char_start": 24,
+        "char_end": 185
+      },
+      "supporting_sentences": [
+        "3** Strengthen inclusive and sustainable urbanization and capacity for participatory, integrated and sustainable human settlement planning and management by 2030"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.8129519003065367,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the term used to describe the evaluation of how effectively urban land resources are utilized?",
+      "answer": "urban land-use efficiency",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Background",
+        "segment_id": "6_1",
+        "char_start": 228,
+        "char_end": 279
+      },
+      "supporting_sentences": [
+        "Therefore, beyond traditional land-cover metrics (e"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.38366220984448396,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range for the DMSP-OLS annual NTL composites dataset?",
+      "answer": "2000–2013",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "6_2",
+        "char_start": 40,
+        "char_end": 92
+      },
+      "supporting_sentences": [
+        "* **DMSP-OLS** annual NTL composites (**2000–2013**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4891311316213512,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset provides monthly nighttime light (NTL) composites from January 2012 to December 2021?",
+      "answer": "NPP-VIIRS",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "6_2",
+        "char_start": 58,
+        "char_end": 120
+      },
+      "supporting_sentences": [
+        "* **NPP-VIIRS** monthly NTL composites (**Jan 2012–Dec 2021**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.690139619638506,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the years for which GlobeLand30 land-cover data are available?",
+      "answer": "2010, 2020",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "6_2",
+        "char_start": 155,
+        "char_end": 205
+      },
+      "supporting_sentences": [
+        "* **GlobeLand30** land-cover data (**2010, 2020**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.49116651142292295,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the annual VIIRS composites used in the study?",
+      "answer": "2012–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "6",
+        "section": "1) Building a Global “VIIRS-Like” Nighttime Light Dataset (2000–2021)",
+        "segment_id": "6_3",
+        "char_start": 6,
+        "char_end": 13
+      },
+      "supporting_sentences": [
+        ", 2021)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6785230055667654,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of analysis used in the study?",
+      "answer": "Parcel",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 126,
+        "char_end": 135
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3950605134726934,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which machine learning model was applied to evaluate the impact of spatial combination features on land-use efficiency assessment accuracy?",
+      "answer": "XGBoost",
+      "category": "method",
+      "source_span": {
+        "doc_id": "6",
+        "section": "3) Evaluating Land-Use Efficiency with Spatial Combination Features",
+        "segment_id": "6_5",
+        "char_start": 386,
+        "char_end": 395
+      },
+      "supporting_sentences": [
+        "jpg)\n\n---"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2729661062974311,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 40,
+    "discard_reasons": {
+      "semantic_low": 8,
+      "dup_question": 1
+    },
+    "phase": {
+      "p1": 15,
+      "p2": 31,
+      "p3": 40
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/6.md"
+}

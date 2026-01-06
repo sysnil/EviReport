@@ -1,0 +1,810 @@
+{
+  "quiz_bank": [
+    {
+      "question": "What is the indicator used for large-lake water quality in support of SDG 6.6.1?",
+      "answer": "Transparency",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 204,
+        "char_end": 313
+      },
+      "supporting_sentences": [
+        "Transparency is used here as an indicator of large-lake water quality to support global monitoring of **SDG 6"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.49868163020449724,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which dataset is used as the primary data source for constructing the global transparency model?",
+      "answer": "Satellite remote sensing",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 56,
+        "char_end": 165
+      },
+      "supporting_sentences": [
+        "Transparency is used here as an indicator of large-lake water quality to support global monitoring of **SDG 6"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.26822728061842555,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the transparency product for large lakes/reservoirs?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 240,
+        "char_end": 243
+      },
+      "supporting_sentences": [
+        "1**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3701187132130057,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit for the annual transparency change rate mentioned in the report?",
+      "answer": "cm/a",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 656,
+        "char_end": 665
+      },
+      "supporting_sentences": [
+        "0 cm/a**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6292035060956279,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which time range is used to calculate the annual transparency change rates in Figures 3.7–3.10?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 1094,
+        "char_end": 1150
+      },
+      "supporting_sentences": [
+        "annual change rate by climate zone (2000–2021)\n*Figure 3"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5153426759488866,
+        "passed": true
+      }
+    },
+    {
+      "question": "What statistical significance threshold (p-value) is used to determine significant upward or downward trends in lake transparency?",
+      "answer": "$p<0.05$",
+      "category": "method",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 436,
+        "char_end": 442
+      },
+      "supporting_sentences": [
+        "05$**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.608817204458639,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of large lakes and reservoirs globally showed a significant upward trend in transparency from 2000 to 2021?",
+      "answer": "44.2%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 360,
+        "char_end": 376
+      },
+      "supporting_sentences": [
+        "4 cm/a** and **1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4575839488039624,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which satellite dataset was used as the primary input for the transparency retrieval model?",
+      "answer": "MODIS Terra reflectance was used as the primary input.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Methodology",
+        "segment_id": "4_3",
+        "char_start": 144,
+        "char_end": 206
+      },
+      "supporting_sentences": [
+        ", 2020), with **MODIS Terra** reflectance as the primary input"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9063908985746599,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the satellite-based model developed for in relation to SDG 6.6.1?",
+      "answer": "A satellite-based global transparency inversion model for large lakes/reservoirs.",
+      "category": "method",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 0,
+        "char_end": 174
+      },
+      "supporting_sentences": [
+        "* Proposed and validated a **satellite-based global transparency inversion model** for large lakes/reservoirs, and produced **global transparency maps for summers 2000–2021**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9141295960879067,
+        "passed": true
+      }
+    },
+    {
+      "question": "How did water transparency trends differ between cold-temperate and warm-temperate low-transparency lakes from 2000 to 2021?",
+      "answer": "Increases are notable in cold-temperate regions, while warm-temperate low-transparency lakes show a tendency toward further decline.",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 355,
+        "char_end": 498
+      },
+      "supporting_sentences": [
+        "Increases are **notable in cold-temperate regions**, while **warm-temperate low-transparency** lakes show a tendency toward **further decline**"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.970608138787987,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the MODIS Terra surface reflectance data used?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "4_2",
+        "char_start": 81,
+        "char_end": 212
+      },
+      "supporting_sentences": [
+        "* **Satellite remote sensing:** MODIS **Terra** surface reflectance (MOD09A1), **500 m** resolution, **2000–2021**, global coverage"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2787465087033779,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the MODIS Terra surface reflectance data?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "4_2",
+        "char_start": 103,
+        "char_end": 234
+      },
+      "supporting_sentences": [
+        "* **Satellite remote sensing:** MODIS **Terra** surface reflectance (MOD09A1), **500 m** resolution, **2000–2021**, global coverage"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.40561195434139136,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of measurement for transparency in Figure 3.5?",
+      "answer": "m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 7,
+        "char_end": 70
+      },
+      "supporting_sentences": [
+        "5**, with continental and climatic-zone summaries in **Figure 3"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.28449734013025935,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the average transparency in low latitudes (near the equator to about ±20°) for large lakes/reservoirs during 2000–2021?",
+      "answer": "< 1 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 470,
+        "char_end": 479
+      },
+      "supporting_sentences": [
+        "*Figure 3"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2350303450746246,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator is addressed by the global transparency maps of large lakes and reservoirs?",
+      "answer": "SDG 6.6.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 184,
+        "char_end": 197
+      },
+      "supporting_sentences": [
+        "* For **SDG 6"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6769941952349937,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range covered by the global transparency maps for summers?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 163,
+        "char_end": 220
+      },
+      "supporting_sentences": [
+        "From **2000 to 2021**, transparency **increased overall**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5522333755548662,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which SDG indicator does the study provide information for regarding lake and reservoir transparency?",
+      "answer": "SDG 6.6.1",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 184,
+        "char_end": 197
+      },
+      "supporting_sentences": [
+        "* For **SDG 6"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6769941952349937,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the global transparency maps produced in the study?",
+      "answer": "Summers 2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Key Results",
+        "segment_id": "4_6",
+        "char_start": 155,
+        "char_end": 212
+      },
+      "supporting_sentences": [
+        "From **2000 to 2021**, transparency **increased overall**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4562131719022415,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit for the annual transparency change rate?",
+      "answer": "cm/a",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 656,
+        "char_end": 665
+      },
+      "supporting_sentences": [
+        "0 cm/a**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.6292035060956279,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which time range is used to calculate the annual transparency change rates in Figures 3.7–3.10?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 1094,
+        "char_end": 1150
+      },
+      "supporting_sentences": [
+        "annual change rate by climate zone (2000–2021)\n*Figure 3"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.5153426759488866,
+        "passed": true
+      }
+    },
+    {
+      "question": "What statistical threshold defines a significant trend in transparency change?",
+      "answer": "$p<0.05$",
+      "category": "method",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 436,
+        "char_end": 442
+      },
+      "supporting_sentences": [
+        "05$**)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.608817204458639,
+        "passed": true
+      }
+    },
+    {
+      "question": "What percentage of large lakes and reservoirs globally showed a significant upward trend in transparency from 2000 to 2021?",
+      "answer": "44.2%",
+      "category": "value",
+      "source_span": {
+        "doc_id": "4",
+        "section": "2) Long-Term Changes (2000–2021)",
+        "segment_id": "4_5",
+        "char_start": 360,
+        "char_end": 376
+      },
+      "supporting_sentences": [
+        "4 cm/a** and **1"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "value"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.4575839488039624,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the unit of measurement for transparency in Figure 3.5?",
+      "answer": "m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 7,
+        "char_end": 70
+      },
+      "supporting_sentences": [
+        "5**, with continental and climatic-zone summaries in **Figure 3"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.28449734013025935,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which time period is covered by the climatological mean transparency data for large lakes/reservoirs?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 81,
+        "char_end": 173
+      },
+      "supporting_sentences": [
+        "* Climatological mean transparency (2000–2021) of large lakes/reservoirs worldwide\n*Figure 3"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.44582061399912576,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the average transparency of large lakes/reservoirs in low latitudes (near the equator to about ±20°)?",
+      "answer": "< 1 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 470,
+        "char_end": 479
+      },
+      "supporting_sentences": [
+        "*Figure 3"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2350303450746246,
+        "passed": true
+      }
+    },
+    {
+      "question": "How does lake transparency vary with latitude according to the meridional pattern described?",
+      "answer": "Transparency shows a concave meridional pattern: high latitudes have relatively high transparency (averaging around 4 m), while low latitudes near the equator to about ±20° have lower transparency (averaging < 1 m).",
+      "category": "trend",
+      "source_span": {
+        "doc_id": "4",
+        "section": "1) Spatial Patterns (2000–2021)",
+        "segment_id": "4_4",
+        "char_start": 184,
+        "char_end": 478
+      },
+      "supporting_sentences": [
+        "Transparency exhibits strong regional contrasts and a **concave** meridional pattern: **high latitudes** near the poles show relatively **high transparency** (averaging around **4 m**), while **low latitudes** near the equator to about **±20°** show **lower transparency** (averaging **< 1 m**)"
+      ],
+      "difficulty": "hard",
+      "topic_tags": [
+        "trend"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9449693561140999,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the spatial resolution of the MODIS Terra surface reflectance data used?",
+      "answer": "500 m",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "4_2",
+        "char_start": 81,
+        "char_end": 212
+      },
+      "supporting_sentences": [
+        "* **Satellite remote sensing:** MODIS **Terra** surface reflectance (MOD09A1), **500 m** resolution, **2000–2021**, global coverage"
+      ],
+      "difficulty": "easy",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.2787465087033779,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which satellite dataset is used for surface reflectance, and what is its temporal coverage?",
+      "answer": "MODIS Terra surface reflectance (MOD09A1), 2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "4_2",
+        "char_start": 0,
+        "char_end": 131
+      },
+      "supporting_sentences": [
+        "* **Satellite remote sensing:** MODIS **Terra** surface reflectance (MOD09A1), **500 m** resolution, **2000–2021**, global coverage"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8146977468107336,
+        "passed": true
+      }
+    },
+    {
+      "question": "What are the sources of in situ water transparency data for China?",
+      "answer": "China surface-water transparency datasets from the National Earth System Science Data Center and the China Lake Scientific Database",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Earth Big Data Utilized",
+        "segment_id": "4_2",
+        "char_start": 133,
+        "char_end": 393
+      },
+      "supporting_sentences": [
+        "* **In situ water data:** China surface-water transparency datasets; transparency records from the National Earth System Science Data Center and the China Lake Scientific Database; **European Multi-Lake Survey (EMLS)** shared dataset; **AquaSat** dataset (USA)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.8582925453727073,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the indicator used to assess large-lake water quality in support of SDG 6.6.1?",
+      "answer": "Transparency",
+      "category": "definition",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 204,
+        "char_end": 313
+      },
+      "supporting_sentences": [
+        "Transparency is used here as an indicator of large-lake water quality to support global monitoring of **SDG 6"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "definition"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.49868163020449724,
+        "passed": true
+      }
+    },
+    {
+      "question": "What is the time range of the transparency product for large lakes and reservoirs?",
+      "answer": "2000–2021",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 240,
+        "char_end": 243
+      },
+      "supporting_sentences": [
+        "1**"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.3701187132130057,
+        "passed": true
+      }
+    },
+    {
+      "question": "What method was used to construct the global transparency model?",
+      "answer": "An optical color-parameter-based inversion model",
+      "category": "method",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Conclusions and Outlook",
+        "segment_id": "4_7",
+        "char_start": 6,
+        "char_end": 168
+      },
+      "supporting_sentences": [
+        "We note that satellite-based lake/reservoir ecological assessments still focus mainly on **optical** water-quality parameters (as in this transparency-based case)"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "method"
+      ],
+      "validation": {
+        "string_match": true,
+        "semantic_score": 0.48433676425113986,
+        "passed": true
+      }
+    },
+    {
+      "question": "Which satellite dataset was used as the primary input for the transparency retrieval model?",
+      "answer": "MODIS Terra reflectance was used as the primary input.",
+      "category": "dataset",
+      "source_span": {
+        "doc_id": "4",
+        "section": "Methodology",
+        "segment_id": "4_3",
+        "char_start": 144,
+        "char_end": 206
+      },
+      "supporting_sentences": [
+        ", 2020), with **MODIS Terra** reflectance as the primary input"
+      ],
+      "difficulty": "medium",
+      "topic_tags": [
+        "dataset"
+      ],
+      "validation": {
+        "string_match": false,
+        "semantic_score": 0.9063908985746599,
+        "passed": true
+      }
+    }
+  ],
+  "gen_stats": {
+    "attempts": 12,
+    "accepted": 33,
+    "discard_reasons": {
+      "semantic_low": 49,
+      "dup_question": 19
+    },
+    "phase": {
+      "p1": 16,
+      "p2": 33,
+      "p3": 0
+    }
+  },
+  "md": "/data/bulk1/zhliu/SDG-report-paper/eval/quiz/export_report/translate/4.md"
+}
